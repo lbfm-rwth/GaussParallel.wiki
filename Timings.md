@@ -1,3 +1,4 @@
+### Moderate Matrix, n = 6000, K = F_5
 ```
 THREADS: 4
 gap> n := 6000;; chopSize := 6;; q := 5;;
@@ -22,4 +23,21 @@ Lock statistics(estimates):
 acquired - 161553, contended - 108, factor - 0%
 Locks acquired and contention counters per thread:
 [ [ 5, 161553, 108 ] ]
+```
+
+### Bigger Matrix, n = 10.000, K = F_5 
+
+```
+THREADS: 4
+gap> chopSize := 10;; n := 10000;; q := 5;;
+gap> A := RandomMat(n, n, GF(q));; time;
+66152
+gap> prepare();; compute();; evaluate();;
+Wall time parallel execution: 130279133
+CPU time parallel execution: 408387000
+Wall time Gauss pkg execution: 550531939
+Lock statistics(estimates):
+acquired - 636444, contended - 15790, factor - 2%
+Locks acquired and contention counters per thread:
+[ [ 5, 143564, 4324 ], [ 6, 160087, 3798 ], [ 7, 161111, 4199 ], [ 8, 171682, 3469 ] ]
 ```
