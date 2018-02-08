@@ -1,3 +1,5 @@
+See [my_example.g](https://github.com/ssiccha/GaussPar/blob/master/my_example.g)
+
 ### Moderate Matrix, n = 6000, K = F_5
 ```
 THREADS: 4
